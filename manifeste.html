@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" href="favicon-32.png" sizes="32x32">
 <link rel="icon" type="image/png" href="favicon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="Le Manifeste Krysopée — le texte-source : diagnostic, loi de la tension résolue, architecture en cinq strates, positionnement, système, projet.">
+<meta name="description" content="Le Manifeste Krysopée, le texte-source : diagnostic, loi de la tension résolue, architecture en cinq strates, l’erreur, la tenue, les trois vitesses, le projet, la souveraineté.">
 <link rel="canonical" href="https://krysopee.capital/manifeste.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://krysopee.capital/manifeste.html">
@@ -60,12 +60,23 @@
 }
 .glossaire-def { font-family: var(--font-corps); font-weight: 400; font-size: 0.82rem; line-height: 1.75; color: var(--text-sec); }
 
+.manifeste-embleme { background: #0A0F18; line-height: 0; }
+.manifeste-embleme img { display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto; }
+.manifeste-hero { padding-top: 4rem; }
+.chapitre-sous { margin: 2rem 0 0.9rem; }
+.cycle-texte { max-width: 640px; margin: 0 auto 0.8rem; padding: 0 1.5rem; text-align: center; }
+.cycle-note { font-size: 0.8rem; font-style: italic; margin-bottom: 2.5rem; }
+.cycle-ops { list-style: none; margin: 1.2rem auto 0; max-width: 200px; text-align: left; }
+.cycle-ops li { font-size: 0.75rem; line-height: 1.6; color: var(--text-sec); padding: 0.7rem 0; border-top: 0.5px solid var(--bord-pale); }
+.op-nom { color: var(--text); font-style: italic; }
+.op-pierre { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 50%; border: 1px solid var(--or); margin-right: 0.45rem; }
+
 /* Frise des quatre phases */
 .cycle-section { padding: 1rem 0 3rem; border-bottom: 0.5px solid var(--bord-fin); margin-bottom: 1rem; }
 .cycle-eyebrow {
   font-family: var(--font-corps); font-weight: 400; font-size: 0.74rem;
   letter-spacing: 0.3em; text-transform: uppercase; color: var(--or); opacity: 0.55;
-  text-align: center; display: block; margin-bottom: 2.5rem;
+  text-align: center; display: block; margin-bottom: 1.2rem;
 }
 .cycle-grille { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; align-items: start; padding: 0 2rem; }
 .cycle-item { text-align: center; position: relative; padding: 0 1rem; }
@@ -88,7 +99,7 @@
 }
 
 @media (max-width: 900px) {
-  .manifeste-hero { padding: 5rem 1.5rem 2.5rem; }
+  .manifeste-hero { padding: 3rem 1.5rem 2.5rem; }
   .manifeste-corps { padding: 1rem 1.5rem 3rem; }
   .glossaire-grille { grid-template-columns: 1fr; }
   .glossaire-section { padding: 1rem 1.5rem 4rem; }
@@ -115,10 +126,14 @@
   <a href="contact.html" class="nav-contact">Entrer en contact</a>
 </nav>
 
+<figure class="manifeste-embleme">
+  <img src="chrysalide-ailee.webp" alt="Une chrysalide ailée entourée des sept pierres de l’œuvre" width="1568" height="588">
+</figure>
+
 <section class="manifeste-hero">
   <p class="act-label" style="display:block;margin-bottom:1.2rem;">Le texte-source</p>
   <h1 class="manifeste-epigraphe">Ce qui se comprend trop vite ne s'est jamais vraiment compris.</h1>
-  <p class="manifeste-chapo">Ce texte ne nomme pas ses sources. Certaines traditions anciennes, disparates dans leur forme mais convergentes dans leur fond, ont depuis longtemps formulé ce qu'il tente de reformuler pour le marché. Nous ne prétendons rien inventer — nous prétendons avoir vérifié, sur des marchés réels et avec du capital réel, que ces lois ne sont pas des métaphores.</p>
+  <p class="manifeste-chapo">Ce texte ne nomme pas ses sources. Certaines traditions anciennes, disparates dans leur forme mais convergentes dans leur fond, ont depuis longtemps formulé ce qu’il tente de reformuler pour le marché. Nous ne prétendons rien inventer : nous mettons ces lois à l’épreuve, sur des marchés réels et avec du capital réel.</p>
 </section>
 
 <section class="manifeste-corps">
@@ -126,43 +141,61 @@
   <div class="chapitre">
     <span class="chapitre-num">I</span>
     <h2 class="chapitre-titre t-h2">Le Diagnostic</h2>
-    <p>Le marché n'est pas chaotique. Il est saturé de signaux — ce n'est pas la même chose. La plupart de ceux qui l'abordent répondent à cette densité par l'agitation : plus de trades, plus d'indicateurs, plus de certitude affichée pour compenser l'absence de certitude réelle. Ce n'est pas une méthode, c'est un symptôme.</p>
-    <p>Cette conviction n'est pas née d'une lecture. Elle est née d'un compte réel, d'un capital réel, et d'un mécanisme qui referme la porte derrière chaque gain — parce qu'une conviction qui n'a jamais rien coûté n'est encore qu'une opinion.</p>
-    <p>Ce qui est revendiqué n'est pas la prédiction, mais la reconnaissance : une structure déjà vue mille fois — et le refus d'agir quand elle ne s'est pas encore formée.</p>
+    <p>Le marché n’est pas chaotique. Il est saturé de signaux, ce qui n’est pas la même chose. La plupart de ceux qui l’abordent répondent à cette densité par l’agitation : plus de trades, plus d’indicateurs, plus de certitude affichée pour compenser l’absence de certitude réelle. Ce n’est pas une méthode, c’est un symptôme.</p>
+    <p>Cette conviction n’est pas née d’une lecture. Elle est née d’un compte réel et d’un capital réel, parce qu’une conviction qui n’a jamais rien coûté n’est encore qu’une opinion.</p>
+    <p>Ce qui est revendiqué n’est pas la prédiction, mais la reconnaissance : une structure déjà vue mille fois, et le refus d’agir quand elle ne s’est pas encore formée.</p>
+    <p>Ne pas intervenir est aussi une décision.</p>
   </div>
 
   <div class="chapitre">
     <span class="chapitre-num">II</span>
     <h2 class="chapitre-titre t-h2">La Loi de la Tension Résolue</h2>
-    <p class="t-citation">Aucune force ne l'emporte durablement sans finir par nourrir celle qui la conteste.</p>
-    <p>Toute structure stable — un marché, un individu, un système — est le produit d'une tension entre deux forces asymétriques qui ne s'annulent jamais, mais se compensent dans le temps.</p>
-    <p>Sur le marché, une impulsion qui dépasse durablement son équilibre crée une dette de retour qui se règle tôt ou tard. Sur l'individu, la maîtrise n'est pas l'absence de doute, mais la discipline qui le contient sans le laisser gouverner la décision. Sur le système, chaque degré de liberté gagné se paie d'un degré de protection accepté.</p>
+    <p class="t-citation">Aucune force ne l’emporte durablement sans finir par nourrir celle qui la conteste.</p>
+    <p>Toute structure stable (un marché, un individu, un système) est le produit d’une tension entre deux forces asymétriques qui ne s’annulent jamais, mais se compensent dans le temps.</p>
+    <p>Sur le marché, une impulsion qui dépasse durablement son équilibre appelle un retour, dont ni l’heure ni l’ampleur ne sont connues. Sur l’individu, la maîtrise n’est pas l’absence de doute, mais la discipline qui le contient sans le laisser gouverner la décision. Sur le système, chaque degré de liberté gagné se paie d’un degré de protection accepté.</p>
   </div>
 
 </section>
 
 <section class="cycle-section">
-  <span class="cycle-eyebrow">Le cycle, en quatre phases</span>
+  <h3 class="cycle-eyebrow">Le cycle : quatre temps, sept opérations</h3>
+  <p class="cycle-texte">Les quatre noms de l’œuvre disent où en est la matière. Les sept opérations disent ce qu’elle subit.</p>
+  <p class="cycle-texte cycle-note">Cette architecture est une synthèse symbolique propre à Krysopée, inspirée des traditions alchimiques. Elle ne prétend pas en restituer une séquence universelle.</p>
   <div class="cycle-grille">
     <div class="cycle-item">
-      <div class="cycle-img"><img src="nigredo-corbeau.webp" alt="Illustration d'un corbeau, symbole de la phase Nigredo, la compression maximale" width="1200" height="827" loading="lazy"></div>
-      <p class="cycle-nom">Nigredo</p>
-      <p class="cycle-phrase">La compression maximale, avant toute résolution.</p>
+      <div class="cycle-img"><img src="nigredo-corbeau.webp" alt="Illustration d’un corbeau, symbole de la phase Nigredo" width="1200" height="827" loading="lazy"></div>
+      <p class="cycle-nom">Nigredo, le corbeau</p>
+      <p class="cycle-phrase">La forme ancienne doit céder.</p>
+      <ul class="cycle-ops">
+        <li><span class="op-nom"><i class="op-pierre" style="background:#111" aria-hidden="true"></i>Calcination</span> <span class="op-couleur">(noir)</span><br>Le feu consume les certitudes héritées du mouvement précédent.</li>
+        <li><span class="op-nom"><i class="op-pierre" style="background:#2E8B57" aria-hidden="true"></i>Dissolution</span> <span class="op-couleur">(vert)</span><br>La forme se défait, les repères cessent de tenir.</li>
+        <li><span class="op-nom"><i class="op-pierre" style="background:#2457C5" aria-hidden="true"></i>Séparation</span> <span class="op-couleur">(bleu)</span><br>Ce qui porte encore se distingue du résidu.</li>
+      </ul>
     </div>
     <div class="cycle-item">
-      <div class="cycle-img"><img src="albedo-cygne.webp" alt="Illustration d'un cygne, symbole de la phase Albedo, la clarté qui suit" width="1200" height="845" loading="lazy"></div>
-      <p class="cycle-nom">Albedo</p>
-      <p class="cycle-phrase">La clarté qui suit, sans supprimer le doute.</p>
+      <div class="cycle-img"><img src="albedo-cygne.webp" alt="Illustration d’un cygne, symbole de la phase Albedo" width="1200" height="845" loading="lazy"></div>
+      <p class="cycle-nom">Albedo, le cygne</p>
+      <p class="cycle-phrase">La clarté revient, sans supprimer le doute.</p>
+      <ul class="cycle-ops">
+        <li><span class="op-nom"><i class="op-pierre" style="background:#FFF" aria-hidden="true"></i>Conjonction</span> <span class="op-couleur">(blanc)</span><br>Les forces séparées se rejoignent, une tension nouvelle se noue.</li>
+      </ul>
     </div>
     <div class="cycle-item">
-      <div class="cycle-img"><img src="citrinitas-aigle.webp" alt="Illustration d'un aigle, symbole de la phase Citrinitas, le discernement stable" width="1200" height="841" loading="lazy"></div>
-      <p class="cycle-nom">Citrinitas</p>
-      <p class="cycle-phrase">Le discernement devenu stable, plus occasionnel.</p>
+      <div class="cycle-img"><img src="citrinitas-aigle.webp" alt="Illustration d’un aigle, symbole de la phase Citrinitas" width="1200" height="841" loading="lazy"></div>
+      <p class="cycle-nom">Citrinitas, l’aigle</p>
+      <p class="cycle-phrase">Le discernement devient stable, et non plus occasionnel.</p>
+      <ul class="cycle-ops">
+        <li><span class="op-nom"><i class="op-pierre" style="background:#E3B21C" aria-hidden="true"></i>Fermentation</span> <span class="op-couleur">(jaune)</span><br>Sous l’immobilité apparente, quelque chose commence à travailler.</li>
+        <li><span class="op-nom"><i class="op-pierre" style="background:#7B3FA0" aria-hidden="true"></i>Distillation</span> <span class="op-couleur">(violet)</span><br>La lecture s’épure, le bruit reste au fond du vase.</li>
+      </ul>
     </div>
     <div class="cycle-item">
-      <div class="cycle-img"><img src="rubedo-pelican.webp" alt="Illustration d'un pélican, symbole de la phase Rubedo, la libération" width="1200" height="835" loading="lazy"></div>
-      <p class="cycle-nom">Rubedo</p>
-      <p class="cycle-phrase">La libération — qui redevient un point de départ.</p>
+      <div class="cycle-img"><img src="rubedo-pelican.webp" alt="Illustration d’un pélican, symbole de la phase Rubedo" width="1200" height="835" loading="lazy"></div>
+      <p class="cycle-nom">Rubedo, le pélican</p>
+      <p class="cycle-phrase">La libération, qui redevient un point de départ.</p>
+      <ul class="cycle-ops">
+        <li><span class="op-nom"><i class="op-pierre" style="background:#B3261E" aria-hidden="true"></i>Coagulation</span> <span class="op-couleur">(rouge)</span><br>La forme prend corps. Elle sera la matière du prochain feu.</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -172,49 +205,67 @@
   <div class="chapitre" style="padding-top:0;">
     <span class="chapitre-num">III</span>
     <h2 class="chapitre-titre t-h2">Le Nom : Krysalide</h2>
-    <p>Une chrysalide n'est pas un état de repos. C'est l'instant où la forme extérieure se fige en apparence pendant que tout, à l'intérieur, se réorganise entièrement — une mue qu'on ne peut ni hâter sans la détruire, ni observer directement dans son travail réel.</p>
-    <p>C'est cette étape qu'un marché traverse aussi : la phase de compression, où la tension s'accumule sans encore se traduire en mouvement visible. Nos outils cherchent à la lire pour ce qu'elle est plutôt que pour ce qu'elle laisse paraître. Réagir au seul mouvement déjà exprimé, c'est arriver après la mue. La lire avant qu'elle ne se résolve, c'est encore lire du bruit. Entre les deux se trouve la seule fenêtre qui compte.</p>
+    <p>Une chrysalide n’est pas un état de repos. C’est l’instant où la forme extérieure se fige en apparence pendant que tout, à l’intérieur, se réorganise entièrement : une mue qu’on ne peut ni hâter sans la détruire, ni observer directement dans son travail réel.</p>
+    <p>C’est cette étape qu’un marché traverse aussi : la phase de compression, où la tension s’accumule sans encore se traduire en mouvement visible. Elle répond, dans le cycle, à la Fermentation. Nos outils cherchent à la lire pour ce qu’elle est plutôt que pour ce qu’elle laisse paraître. Réagir au seul mouvement déjà exprimé, c’est arriver après la mue. Agir avant que la forme ne se dégage, c’est encore agir sur du bruit. Entre les deux se trouve la seule fenêtre qui compte.</p>
+    <p>Krysalide est aussi le nom du premier compte ouvert en propre par Krysopée, là où cette loi est mise à l’épreuve.</p>
   </div>
 
   <div class="chapitre">
     <span class="chapitre-num">IV</span>
-    <h2 class="chapitre-titre t-h2">L'Architecture</h2>
+    <h2 class="chapitre-titre t-h2">L’Architecture</h2>
     <p>Un système qui applique une loi doit lui-même en porter la structure. Cinq strates, chacune héritant de celle qui la précède plutôt que la remplaçant :</p>
     <ul class="architecture-strates">
-      <li><strong>Observation</strong> — la lecture du prix à travers plusieurs échelles de temps superposées.</li>
-      <li><strong>Modélisation</strong> — la donnée brute devenue structure, sans jamais prédire ce qu'elle se contente de cartographier.</li>
-      <li><strong>Décision</strong> — un faisceau de conditions convergentes, jamais une condition isolée.</li>
-      <li><strong>Exécution</strong> — un risque chiffré avant l'entrée, un plancher de protection qui remonte à chaque palier atteint.</li>
-      <li><strong>Retour d'expérience</strong> — la relecture qui empêche les quatre strates précédentes de se répéter sans apprentissage.</li>
+      <li><strong>Observation</strong> : la lecture du prix à travers plusieurs échelles de temps superposées.</li>
+      <li><strong>Modélisation</strong> : la donnée brute devenue structure, sans jamais prédire ce qu’elle se contente de cartographier.</li>
+      <li><strong>Décision</strong> : un faisceau de conditions convergentes, jamais une condition isolée.</li>
+      <li><strong>Exécution</strong> : un risque chiffré avant l’entrée, un plancher de protection qui remonte à chaque palier atteint.</li>
+      <li><strong>Retour d’expérience</strong> : la relecture qui empêche les quatre strates précédentes de se répéter sans apprentissage.</li>
     </ul>
-    <p>Ce cycle ne se parcourt pas une fois : la dernière strate nourrit la première à l'itération suivante.</p>
+    <p>Ce cycle ne se parcourt pas une fois : la dernière strate nourrit la première à l’itération suivante.</p>
   </div>
 
   <div class="chapitre">
     <span class="chapitre-num">V</span>
-    <h2 class="chapitre-titre t-h2">Positionnement &amp; Marque</h2>
-    <p><strong>Krysalide</strong> porte, dans sa gestion, ce qui ne se négocie pas : la patience de laisser une lecture se former entièrement avant d'agir sur elle.</p>
-    <p><strong>La Prime de Souveraineté</strong> est l'avantage durable né de la possession entière de sa méthode, de ses outils et de son jugement — distinct de toute rente ou de tout privilège accordé de l'extérieur.</p>
-    <p><strong>Nemini Teneri</strong> : ne rien devoir à personne pour la validité de ce qui est avancé, et ne pas répondre à la critique nommée qui cherche l'effet plutôt que la vérité.</p>
-    <p>Le principe de réserve, enfin, s'étend à toute la communication : Krysopée préfère être trouvée par ceux qui la cherchent véritablement plutôt que rencontrée par ceux qui ne la retiendront pas.</p>
+    <h2 class="chapitre-titre t-h2">L’Erreur</h2>
+    <p>Une lecture juste peut mener à une perte, une lecture fausse à un gain. Le résultat d’un jour ne juge pas la méthode. Toute décision porte donc, avant d’être prise, le point où elle sera reconnue fausse. Ce point ne se discute plus ensuite. Perdre selon la règle fait partie de l’œuvre ; gagner contre elle la corrompt.</p>
   </div>
 
   <div class="chapitre">
     <span class="chapitre-num">VI</span>
-    <h2 class="chapitre-titre t-h2">Le Système</h2>
-    <p>La lecture du marché s'organise en strates de vitesse — une strate courte qui capte l'impulsion, une intermédiaire qui la valide, une longue qui la contient. C'est leur alignement, ou leur désaccord, qui constitue l'information.</p>
-    <p>Autour de cette lecture, un mécanisme de protection dynamique referme progressivement la porte derrière chaque objectif atteint — jamais avant, jamais de façon statique.</p>
-    <p>La transmission de cette méthode à un opérateur humain suit la même progression que celle que la méthode observe sur les prix. Ce n'est pas une coïncidence de vocabulaire : c'est une seule cosmologie, appliquée à des échelles différentes.</p>
+    <h2 class="chapitre-titre t-h2">La Tenue</h2>
+    <p>Krysalide porte, dans sa gestion, ce qui ne se négocie pas : la patience de laisser une lecture se former entièrement avant d’agir sur elle.</p>
+    <p>L’absence de transaction n’est pas un défaut d’activité. Elle est parfois la décision la plus juste.</p>
+    <p>La <strong>Prime de Souveraineté</strong> est l’avantage durable né de la possession entière de sa méthode, de ses outils et de son jugement, distinct de toute rente ou de tout privilège accordé de l’extérieur.</p>
+    <p><strong>Nemini Teneri</strong> : ne rien devoir à personne pour la validité de ce qui est avancé, et ne pas répondre à la critique nommée qui cherche l’effet plutôt que la vérité. Ne dépendre de personne ne signifie pas ne rien devoir à la vérité : toute objection pertinente mérite examen.</p>
+    <p>Le <strong>principe de réserve</strong>, enfin, s’étend à toute la communication : Krysopée préfère être trouvée par ceux qui la cherchent véritablement plutôt que rencontrée par ceux qui ne la retiendront pas.</p>
   </div>
 
   <div class="chapitre">
     <span class="chapitre-num">VII</span>
+    <h2 class="chapitre-titre t-h2">Les trois vitesses</h2>
+    <p>La lecture du marché s’organise en strates de vitesse : une strate courte qui capte l’impulsion, une intermédiaire qui la valide, une longue qui la contient. C’est leur alignement, ou leur désaccord, qui constitue l’information.</p>
+    <p>Autour de cette lecture, un mécanisme de protection dynamique referme progressivement la porte derrière chaque objectif atteint, jamais avant, jamais de façon statique.</p>
+    <h3 class="chapitre-sous t-h3">Marché et opérateur : une correspondance à éprouver</h3>
+    <p>Dans les deux cas, l’observation précède la compréhension, la compréhension précède la décision, et l’expérience transforme la manière de voir. Il ne s’agit pas de confondre le marché et l’individu, mais de chercher, à des échelles différentes, des principes qui se répondent. Cette correspondance est un axe de recherche et de transmission, non une conclusion soustraite à l’examen.</p>
+  </div>
+
+  <div class="chapitre">
+    <span class="chapitre-num">VIII</span>
     <h2 class="chapitre-titre t-h2">Le Projet</h2>
-    <p>Ce manifeste n'est pas un aboutissement. Deux productions en traduisent la densité, chacune pour son public :</p>
+    <p>Ce manifeste n’est pas un aboutissement. Trois productions en traduisent la densité :</p>
     <ul class="architecture-strates">
-      <li><strong>Le site</strong> — première traduction visible, une porte d'entrée par strate pour qui veut lire la performance, la méthode, ou la pensée qui la sous-tend.</li>
-      <li><strong>Praxis</strong> — la voix publique récurrente de Krysopée, plus resserrée, démonstrative, vérifiable.</li>
+      <li><strong>Le site</strong>, première traduction visible, une porte d’entrée pour qui veut lire la méthode ou la pensée qui la sous-tend.</li>
+      <li><strong>Praxis</strong>, la voix publique récurrente de Krysopée, plus resserrée, démonstrative, vérifiable.</li>
+      <li><strong>Le journal de bord de Krysalide</strong>, le récit de chaque séance, sans prédiction.</li>
     </ul>
+  </div>
+
+  <div class="chapitre">
+    <h2 class="chapitre-titre t-h2">Conclusion : la souveraineté</h2>
+    <p>La maîtrise ne consiste pas à tout prévoir. Elle commence lorsque l’on apprend à distinguer ce que l’on sait de ce que l’on suppose, ce que l’on peut décider de ce que l’on doit accepter.</p>
+    <p>La souveraineté n’est ni un statut ni un état définitivement acquis. Elle est une construction permanente.</p>
+    <p><strong>Comprendre le monde. Maîtriser ses décisions. Préserver sa liberté.</strong></p>
+    <p><em>Nemini Teneri.</em></p>
   </div>
 
 </section>
@@ -227,47 +278,47 @@
   <div class="glossaire-grille">
     <div class="glossaire-terme">
       <span class="glossaire-mot">Krysalide</span>
-      <p class="glossaire-def">L'état où la forme reste immobile en apparence pendant que tout, à l'intérieur, se réorganise — une mue qu'on ne peut ni hâter, ni lire directement.</p>
+      <p class="glossaire-def">L’état où la forme reste immobile en apparence pendant que tout, à l’intérieur, se réorganise. C’est aussi le nom du premier compte ouvert en propre par Krysopée.</p>
     </div>
     <div class="glossaire-terme">
       <span class="glossaire-mot">Nigredo</span>
-      <p class="glossaire-def">L'instant de compression maximale, avant toute résolution — le plus illisible en apparence, le plus riche en réalité.</p>
+      <p class="glossaire-def">La forme ancienne cède, avant toute résolution : le temps le plus illisible en apparence, le plus riche en réalité. Calcination, dissolution, séparation.</p>
     </div>
     <div class="glossaire-terme">
       <span class="glossaire-mot">Albedo</span>
-      <p class="glossaire-def">La clarté qui suit la compression sans supprimer le doute, mais sans plus s'y soumettre.</p>
+      <p class="glossaire-def">La clarté qui suit, sans supprimer le doute, mais sans plus s’y soumettre. Conjonction.</p>
     </div>
     <div class="glossaire-terme">
       <span class="glossaire-mot">Citrinitas</span>
-      <p class="glossaire-def">Le discernement affiné, la capacité à distinguer le signal du bruit devenue stable plutôt qu'occasionnelle.</p>
+      <p class="glossaire-def">Le discernement affiné, la capacité à distinguer le signal du bruit devenue stable plutôt qu’occasionnelle. Fermentation, distillation.</p>
     </div>
     <div class="glossaire-terme">
       <span class="glossaire-mot">Rubedo</span>
-      <p class="glossaire-def">La libération de ce qui a été construit — l'aboutissement qui redevient, aussitôt, le point de départ d'un nouveau cycle.</p>
+      <p class="glossaire-def">La libération de ce qui a été construit, l’aboutissement qui redevient aussitôt le point de départ d’un nouveau cycle. Coagulation.</p>
     </div>
     <div class="glossaire-terme">
       <span class="glossaire-mot">Loi de la tension résolue</span>
-      <p class="glossaire-def">Toute structure stable est le produit d'une tension entre deux forces asymétriques qui ne s'annulent jamais, mais se compensent dans le temps.</p>
+      <p class="glossaire-def">Toute structure stable est le produit d’une tension entre deux forces asymétriques qui ne s’annulent jamais, mais se compensent dans le temps.</p>
     </div>
     <div class="glossaire-terme">
       <span class="glossaire-mot">Prime de Souveraineté</span>
-      <p class="glossaire-def">L'avantage durable né de la possession entière de sa méthode, de ses outils et de son jugement — distinct de toute rente ou de tout privilège accordé de l'extérieur.</p>
+      <p class="glossaire-def">L’avantage durable né de la possession entière de sa méthode, de ses outils et de son jugement.</p>
     </div>
     <div class="glossaire-terme">
       <span class="glossaire-mot">Nemini Teneri</span>
-      <p class="glossaire-def">Ne rien devoir à personne pour la validité de ce qui est avancé — et ne pas répondre à la critique nommée qui cherche l'effet plutôt que la vérité.</p>
+      <p class="glossaire-def">Ne rien devoir à personne pour la validité de ce qui est avancé, et ne pas répondre à la critique nommée qui cherche l’effet plutôt que la vérité. Ne dépendre de personne ne signifie pas ne rien devoir à la vérité : toute objection pertinente mérite examen.</p>
     </div>
     <div class="glossaire-terme">
       <span class="glossaire-mot">Traduction descendante</span>
-      <p class="glossaire-def">Principe selon lequel la densité de ce texte-source ne se retrouve jamais intacte dans une production qui en découle sans avoir été réécrite pour son public.</p>
+      <p class="glossaire-def">La densité de ce texte-source ne se retrouve jamais intacte dans une production qui en découle sans avoir été réécrite pour son public.</p>
     </div>
     <div class="glossaire-terme">
       <span class="glossaire-mot">Principe de réserve</span>
-      <p class="glossaire-def">Choix de ne jamais nommer les sources précises convoquées par ce texte, pour laisser au lecteur le soin, s'il le souhaite, de les identifier lui-même.</p>
+      <p class="glossaire-def">La retenue dans ce qui se montre : ne pas nommer ses sources, ne pas chercher la portée pour elle-même.</p>
     </div>
     <div class="glossaire-terme">
       <span class="glossaire-mot">Transmission</span>
-      <p class="glossaire-def">Témoignage plutôt que démonstration : montrer ce qui a été vérifié et laisser au receveur la responsabilité d'en faire sa propre preuve, sans jamais chercher à retenir sa dépendance.</p>
+      <p class="glossaire-def">Témoignage plutôt que démonstration : montrer ce qui a été vérifié et laisser au receveur la responsabilité d’en faire sa propre preuve, sans jamais chercher à le retenir dans la dépendance.</p>
     </div>
   </div>
 </section>
